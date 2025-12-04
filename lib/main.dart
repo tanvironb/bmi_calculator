@@ -25,7 +25,7 @@ class MyHomePage extends StatefulWidget {
 }
 
 class _MyHomePageState extends State<MyHomePage> {
-  // Local variables (from PDF)
+  // Local variables 
   double _weight = 0;
   double _height = 0;
   double _bmi = 0;
@@ -89,7 +89,7 @@ class _MyHomePageState extends State<MyHomePage> {
     );
   }
 
-  // UI Layout (from PDF)
+  // UI Layout 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
